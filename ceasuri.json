@@ -1,0 +1,20 @@
+[
+  {
+    "marca": "Casio",
+    "model": "G-Shock",
+    "pret": 450.5,
+    "digital": true
+  },
+  {
+    "marca": "Seiko",
+    "model": "5 Sports",
+    "pret": 1200.0,
+    "digital": false
+  },
+  {
+    "marca": "Apple",
+    "model": "Watch SE",
+    "pret": 1100.0,
+    "digital": true
+  }
+]
